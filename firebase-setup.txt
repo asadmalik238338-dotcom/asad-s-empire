@@ -1,0 +1,18 @@
+=========================================
+     ASAD’S EMPIRE — FIREBASE SETUP GUIDE
+=========================================
+
+🔥 STEP 1 — CREATE FIREBASE PROJECT
+-----------------------------------------
+1. Go to: https://console.firebase.google.com
+2. Click “Add Project” → name it `asads-empire`
+3. Disable Google Analytics (optional)
+4. Wait a few seconds until it’s created.
+
+-----------------------------------------
+🔥 STEP 2 — ADD WEB APP
+-----------------------------------------
+1. Inside your project dashboard, click </> “Web”.
+2. Name it `asads-empire-web` and click “Register App”.
+3. Firebase will show you some JavaScript config keys.
+4. Copy those keys into your `firebase-config.js` file:
